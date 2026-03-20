@@ -166,14 +166,15 @@ def search_observation(patient_resource_id):
         print(f"Error: {response.json()}")
 
 
+
 if __name__ == '__main__':
     print()
     # get_fhir_patient(resource_id='9d035909-a26e-4271-ab8f-e57ca59d2286')
     # search_patient_by_name(name_string='Kuvalis')
-    search_patient_by_name_gender(name_string='Kuvalis', gender='male')
+    search_patient_by_name_gender(name_string='Kuvalis', gender='male',)
     # search_patient_where_address_contains(address_string='West Springfield')
     # get_patient_name_where_address_contains(address_string='West Springfield')
-    # get_patient_where_dob_equals(birth_date='1995-04-23')
+    #get_patient_where_dob_equals(birth_date='1968-02-15')
     # get_patient_gender_where_dob_greater_than(birth_date='2010-01-01')
     # search_condition(patient_resource_id='985ac6ea-c3e8-4bd4-ae43-41683cb26135')
     # search_observation(patient_resource_id='985ac6ea-c3e8-4bd4-ae43-41683cb26135')
