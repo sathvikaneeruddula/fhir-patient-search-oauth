@@ -7,7 +7,10 @@ print("Query: Patient?_lastUpdated=2026-01-19")
 print()
 
 url = f"{BASE_URL}/Patient"
-params = {"_lastUpdated": "2026-01-19"}
+params = {
+    "_lastUpdated": "2026-01-19",
+    "_count": "5"
+}
 
 response = requests.get(url=url, headers=get_headers(), params=params)
 print("URL:", response.url)
