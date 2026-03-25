@@ -50,7 +50,7 @@ Total patients found: 2
   Gender  : male
   DOB     : 1968-02-15
 ```
-
+![Image1 Output](Images/Image1.png)
 ---
 
 ### Category 2: Common Parameter Search
@@ -86,7 +86,7 @@ Total patients found: 5
   DOB         : 1981-08-03
   Last Updated: 2026-01-19T21:37:36+00:00
 ```
-
+![Image2 Output](Images/Image2.png)
 ---
 
 ### Category 3: Modifier Search
@@ -121,7 +121,7 @@ Total patients found: 28
   Gender  : female
   DOB     : 1968-02-15
 ```
-
+![Image3 Output](Images/Image3.png)
 ---
 
 ### Category 4: Prefix Search
@@ -154,7 +154,7 @@ Total patients found: 508
   Gender  : male
   DOB     : 2023-03-19
 ```
-
+![Image4 Output](Images/Image4.png)
 ---
 
 ### Category 5: Multi-Parameter Search
@@ -188,7 +188,7 @@ Total patients found: 2475
   Gender  : female
   DOB     : 1971-11-15
 ```
-
+![Image5 Output](Images/Image5.png)
 ---
 
 ### Category 6: Chaining Search
@@ -234,6 +234,7 @@ queries such as `Encounter?subject:Patient.gender=female` and
 total 0 with the parameter stripped from the self link. Based on this, I
 believe this OpenEMR server does not support chaining.
 
+![Image6 Output](Images/Image6.png)
 ---
 
 ### Category 7: Reverse Chaining (_has)
@@ -277,6 +278,7 @@ behavior I observed in Category 6, and it strongly suggests that this OpenEMR
 server does not support cross-resource search features like chaining or
 reverse chaining.
 
+![Image7 Output](Images/Image7.png)
 ---
 
 ## Part 2: Authentication and Authorization
